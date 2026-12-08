@@ -1,0 +1,3 @@
+programming
+debugging
+validation
